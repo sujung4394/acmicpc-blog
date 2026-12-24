@@ -1,7 +1,5 @@
 # acmicpc-blog
- 
-[About](#about) · [License](#license)
- 
+
 ## About
  
 [백준](https://www.acmicpc.net) 문제 풀이와 알고리즘을 정리하는 블로그 저장소입니다.
