@@ -1,6 +1,6 @@
 # acmicpc-blog
  
-[About](#about) · [Post Format](#post-format) · [Structure](#structure) · [License](#license)
+[About](#about) · [License](#license)
  
 ## About
  
@@ -8,10 +8,10 @@
  
 - **Blog**: <https://sujung4394.github.io/acmicpc-blog/>
 - **Main blog**: <https://sujung4394.github.io>
-- **Built with**: [Jekyll](https://jekyllrb.com), [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)
+- **Built with**: [Jekyll](https://jekyllrb.com), [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes)
 
 
 ## License
  
 - **Posts**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
-- **Template**: [MIT](LICENSE), based on [chirpy-starter](https://github.com/cotes2020/chirpy-starter)
+- **Template**: [MIT](LICENSE), based on [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes)
