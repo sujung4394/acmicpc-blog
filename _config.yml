@@ -4,7 +4,8 @@
 # ---------- 테마 ----------
 theme: minimal-mistakes-jekyll
 # 색상: default, air, aqua, contrast, dark, dirt, neon, mint, plum, sunrise, catppuccin_latte, catppuccin_mocha
-minimal_mistakes_skin: "mint"
+minimal_mistakes_skin: "default"
+brand_color: "#0076C0" # 대표 색상 (백준 파란색). 링크, 목차, 상단 선에 쓰입니다
 
 # ---------- 사이트 정보 ----------
 locale: "ko-KR" # 글의 언어. 메뉴와 버튼 문구는 _data/ui-text.yml에서 영어로 지정
