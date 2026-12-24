@@ -6,7 +6,7 @@
  
 - **Blog**: <https://sujung4394.github.io/acmicpc-blog/>
 - **Main blog**: <https://sujung4394.github.io>
-- **Built with**: [Jekyll](https://jekyllrb.com), [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes)
+- **Built with**: [Jekyll](https://jekyllrb.com), [Minimal Mistakes](https://mmistakes.github.io/minimal-mistakes/)
 
 
 ## License
