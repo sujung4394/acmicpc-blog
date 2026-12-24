@@ -13,6 +13,11 @@
 - type: rss
   icon: "fas fa-rss"
   noblank: true
+
+- type: main-blog
+  icon: "fas fa-house-user"
+  url: "https://sujung4394.github.io/"
+  
 # Uncomment and complete the url below to enable more contact options
 #
 # - type: mastodon
