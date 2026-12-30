@@ -119,3 +119,29 @@ $footer-background-color: mix(#fff, $primary-color, 93%);
     font-size: 0.8em;
   }
 }
+
+
+// 홈 화면의 Recent posts 제목 (다른 페이지의 제목과 같은 크기와 색)
+.layout--home {
+  .page__title {
+    display: none;
+  }
+
+  .archive__subtitle {
+    margin-top: 0;
+    font-size: $type-size-3;
+    color: $text-color;
+  }
+}
+
+// 카테고리나 태그를 선택하면 그 항목의 글만 표시합니다.
+.taxonomy__section {
+  scroll-margin-top: 100vh;
+}
+
+.archive:has(.taxonomy__section:target) {
+  .taxonomy__section:not(:target),
+  .back-to-top {
+    display: none;
+  }
+}
