@@ -20,7 +20,7 @@ repository: "sujung4394/acmicpc-blog"
 # ---------- 프로필 (왼쪽 사이드바) ----------
 author:
   name: "Jeonghun Seo"
-  # avatar: "/assets/img/avatar.jpg" # 사진을 넣은 뒤 맨 앞의 "# "을 지우세요
+  avatar: "/assets/img/avatar.jpg" # 사진을 넣은 뒤 맨 앞의 "# "을 지우세요
   bio: "백준 문제 풀이와 알고리즘을 정리합니다."
   links:
     - label: "Email"
