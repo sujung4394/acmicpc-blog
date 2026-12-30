@@ -33,7 +33,7 @@ author:
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/jeonghun-seo"
     - label: "Tech Blog"
-      icon: "fas fa-fw fa-house-user"
+      icon: "fas fa-fw fa-terminal"
       url: "https://sujung4394.github.io/"
 
 # ---------- 하단 ----------
